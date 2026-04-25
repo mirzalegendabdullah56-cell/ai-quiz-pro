@@ -1,0 +1,80 @@
+{
+  "Rishi": {
+    "games_played": 1,
+    "total_score": 61,
+    "highest_score": 61,
+    "total_correct": 5,
+    "total_questions": 10,
+    "best_category": {
+      "ML": 61
+    },
+    "total_time": 77
+  },
+  "Abdullah Mirza": {
+    "games_played": 1,
+    "total_score": 100,
+    "highest_score": 100,
+    "total_correct": 7,
+    "total_questions": 10,
+    "best_category": {
+      "DL": 100
+    },
+    "total_time": 63
+  },
+  "Rishi and Mirza": {
+    "games_played": 1,
+    "total_score": 102,
+    "highest_score": 102,
+    "total_correct": 7,
+    "total_questions": 10,
+    "best_category": {
+      "ML": 102
+    },
+    "total_time": 127
+  },
+  "penchod": {
+    "games_played": 1,
+    "total_score": 297,
+    "highest_score": 297,
+    "total_correct": 10,
+    "total_questions": 10,
+    "best_category": {
+      "ML": 297
+    },
+    "total_time": 71
+  },
+  "abdullah mirza": {
+    "games_played": 1,
+    "total_score": 128,
+    "highest_score": 128,
+    "total_correct": 6,
+    "total_questions": 10,
+    "best_category": {
+      "ML": 128
+    },
+    "total_time": 59
+  },
+  "umair": {
+    "games_played": 1,
+    "total_score": 91,
+    "highest_score": 91,
+    "total_correct": 6,
+    "total_questions": 10,
+    "best_category": {
+      "ML": 91
+    },
+    "total_time": 44
+  },
+  "PILOT": {
+    "games_played": 3,
+    "total_score": 508,
+    "highest_score": 256,
+    "total_correct": 22,
+    "total_questions": 30,
+    "best_category": {
+      "DL": 439,
+      "ML": 69
+    },
+    "total_time": 109
+  }
+}

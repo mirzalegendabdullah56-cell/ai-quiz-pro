@@ -1,0 +1,101 @@
+[
+  {
+    "username": "penchod",
+    "score": 297,
+    "category": "ML",
+    "difficulty": "pro",
+    "correct": 10,
+    "total": 10,
+    "accuracy": 100,
+    "time_taken": 71,
+    "timestamp": "2026-04-18T16:56:29.026585"
+  },
+  {
+    "username": "PILOT",
+    "score": 256,
+    "category": "DL",
+    "difficulty": "easy",
+    "correct": 9,
+    "total": 10,
+    "accuracy": 90,
+    "time_taken": 38,
+    "timestamp": "2026-04-23T02:05:45.623958"
+  },
+  {
+    "username": "PILOT",
+    "score": 183,
+    "category": "DL",
+    "difficulty": "easy",
+    "correct": 8,
+    "total": 10,
+    "accuracy": 80,
+    "time_taken": 40,
+    "timestamp": "2026-04-22T02:38:49.720507"
+  },
+  {
+    "username": "abdullah mirza",
+    "score": 128,
+    "category": "ML",
+    "difficulty": "easy",
+    "correct": 6,
+    "total": 10,
+    "accuracy": 60,
+    "time_taken": 59,
+    "timestamp": "2026-04-18T19:52:56.985209"
+  },
+  {
+    "username": "Rishi and Mirza",
+    "score": 102,
+    "category": "ML",
+    "difficulty": "pro",
+    "correct": 7,
+    "total": 10,
+    "accuracy": 70,
+    "time_taken": 127,
+    "timestamp": "2026-04-18T16:53:41.916328"
+  },
+  {
+    "username": "Abdullah Mirza",
+    "score": 100,
+    "category": "DL",
+    "difficulty": "medium",
+    "correct": 7,
+    "total": 10,
+    "accuracy": 70,
+    "time_taken": 63,
+    "timestamp": "2026-04-18T16:38:47.757238"
+  },
+  {
+    "username": "umair",
+    "score": 91,
+    "category": "ML",
+    "difficulty": "medium",
+    "correct": 6,
+    "total": 10,
+    "accuracy": 60,
+    "time_taken": 44,
+    "timestamp": "2026-04-20T12:52:44.920305"
+  },
+  {
+    "username": "PILOT",
+    "score": 69,
+    "category": "ML",
+    "difficulty": "easy",
+    "correct": 5,
+    "total": 10,
+    "accuracy": 50,
+    "time_taken": 31,
+    "timestamp": "2026-04-24T14:01:03.116380"
+  },
+  {
+    "username": "Rishi",
+    "score": 61,
+    "category": "ML",
+    "difficulty": "medium",
+    "correct": 5,
+    "total": 10,
+    "accuracy": 50,
+    "time_taken": 77,
+    "timestamp": "2026-04-18T16:36:34.328942"
+  }
+]
